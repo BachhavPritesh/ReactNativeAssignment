@@ -46,7 +46,7 @@ const SignInScreen = ()=>{
 
     return(
         <>
-        <View>
+        <View style={{flex:1,justifyContent:"center",alignItems:"center"}}>
             <Text>Sign In</Text>
              <TextInput placeholder='Enter Your Email' value={email} onChangeText={setEmail}  />
              <TextInput placeholder='Enter Your Password' value={password} onChangeText={setPassword}  />
